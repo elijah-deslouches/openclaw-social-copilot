@@ -1,0 +1,11 @@
+exports/private/
+*.csv
+tone_samples.txt
+chat.db
+chat.db-shm
+chat.db-wal
+.env
+exports/
+*.csv
+*.db
+.env

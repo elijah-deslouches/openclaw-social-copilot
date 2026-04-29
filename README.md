@@ -1,3 +1,24 @@
+## Current Features
+
+- iMessage listener (Mac Mini)
+- AI suggestion generation
+- Manual + custom reply selection
+- Training data capture (pipeline built, not yet populated)
+- SQLite analytics pipeline
+- DBeaver integration
+
+## Architecture
+
+Mac Mini (ingestion)
+→ SQLite DB
+→ rsync
+→ MacBook (analysis via DBeaver)
+
+## Status
+
+Training data collection initialized.
+Model improvement next phase.
+
 # OpenClaw Social Copilot
 
 A personal AI-assisted messaging system designed to reduce overwhelm, suggest replies, and help maintain consistent communication — without automating conversations.
